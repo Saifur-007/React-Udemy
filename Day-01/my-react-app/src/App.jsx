@@ -9,6 +9,14 @@ function App() {
 
   return (
     <>
+      <nav className="navbar" aria-label="Main navigation">
+        <a className="home-link" href="#root">
+          <img src={reactLogo} width="24" height="24" alt="" />
+          Home
+        </a>
+        <a href="#docs">Documentation</a>
+        <a href="#social">Community</a>
+      </nav>
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
@@ -16,7 +24,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>Hello, React!</h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>

@@ -1,3 +1,33 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  padding: 8px clamp(12px, 3vw, 32px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--text-h);
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.navbar .home-link {
+  margin-right: auto;
+  font-weight: 600;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
