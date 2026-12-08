@@ -4,6 +4,31 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 
+function Playground() {
+  const [name, setName] = useState('')
+
+  return (
+    <section id="playground" aria-labelledby="playground-title">
+      <div>
+        <h2 id="playground-title">React playground</h2>
+        <p>Change the name to update the greeting as you type.</p>
+        <label htmlFor="greeting-name">Your name</label>
+        <input
+          id="greeting-name"
+          type="text"
+          placeholder="e.g. Alex"
+          value={name}
+          onChange={(event) => setName(event.target.value)}
+        />
+      </div>
+      <div className="greeting-preview">
+        <span>Live preview</span>
+        <output htmlFor="greeting-name">Hello, {name.trim() || 'world'}!</output>
+      </div>
+    </section>
+  )
+}
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -16,6 +41,7 @@ function App() {
         </a>
         <a href="#docs">Documentation</a>
         <a href="#social">Community</a>
+        <a href="#playground">Playground</a>
       </nav>
       <section id="center">
         <div className="hero">
@@ -122,7 +148,7 @@ function App() {
       </section>
 
       <div className="ticks"></div>
-      <section id="spacer"></section>
+      <Playground />
     </>
   )
 }
