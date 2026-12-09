@@ -29,6 +29,29 @@ function Playground() {
   )
 }
 
+function ReactBasics() {
+  return (
+    <section id="basics" aria-labelledby="basics-title">
+      <h2 id="basics-title">React basics</h2>
+      <p>Explore how the demos on this page work.</p>
+      <details>
+        <summary>How does the counter remember each click?</summary>
+        <p>
+          The counter stores its number in React state. Each click adds one to
+          the previous value, and React updates the button to show the new count.
+        </p>
+      </details>
+      <details>
+        <summary>Why does the greeting change as I type?</summary>
+        <p>
+          Each edit updates the name stored in state. The greeting displays that
+          name, or “world” when the input is empty or contains only spaces.
+        </p>
+      </details>
+    </section>
+  )
+}
+
 function App() {
   const [count, setCount] = useState(0)
 
@@ -42,6 +65,7 @@ function App() {
         <a href="#docs">Documentation</a>
         <a href="#social">Community</a>
         <a href="#playground">Playground</a>
+        <a href="#basics">React basics</a>
       </nav>
       <section id="center">
         <div className="hero">
@@ -149,6 +173,9 @@ function App() {
 
       <div className="ticks"></div>
       <Playground />
+
+      <div className="ticks"></div>
+      <ReactBasics />
     </>
   )
 }

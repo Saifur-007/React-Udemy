@@ -239,6 +239,40 @@
   }
 }
 
+#basics {
+  padding: clamp(20px, 3vw, 32px);
+  border-top: 1px solid var(--border);
+  text-align: left;
+
+  > p {
+    margin-bottom: 20px;
+  }
+
+  details {
+    border-top: 1px solid var(--border);
+  }
+
+  summary {
+    padding: 14px 0;
+    color: var(--text-h);
+    cursor: pointer;
+  }
+
+  summary::marker {
+    color: var(--accent);
+  }
+
+  summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  details p {
+    max-width: 65ch;
+    padding-bottom: 16px;
+  }
+}
+
 .ticks {
   position: relative;
   width: 100%;
